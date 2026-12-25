@@ -1,0 +1,12 @@
+# Libraries the app needs (Streamlit Cloud installs these)
+streamlit
+pandas
+numpy
+openpyxl
+joblib
+osmnx
+networkx
+scipy
+scikit-learn
+folium
+streamlit-folium

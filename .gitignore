@@ -225,3 +225,5 @@ __marimo__/
 # StunTrack
 CLAUDE.md
 data/raw/
+cache/
+.DS_Store
