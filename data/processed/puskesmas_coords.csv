@@ -1,0 +1,21 @@
+puskesmas,kecamatan,lat,lon,source,place_name,check,note,n_records
+ARUNGKEKE,ARUNGKEKE,-5.665523,119.827405,osm_place,Puskesmas Arungkeke,ok,,1484
+BANGKALA,BANGKALA,-5.580471,119.565931,osm_place,Puskesmas Bangkala,ok,,4264
+BARANA,BANGKALA BARAT,-5.491997,119.534861,osm_place,Puskesmas Barana,ok,,2744
+BINAMU,BINAMU,-5.695908,119.687998,osm_place,Puskesmas Binamu,ok,,1642
+BINAMU KOTA,BINAMU,-5.698252,119.723356,osm_place,Puskesmas Binamu Kota,ok,,2873
+BONTOMATENE,TURATEA,-5.578015,119.782688,google_maps,,ok,"PUSKESMAS BONTOMATENE. Google Maps listing. The OSM point ""Pustu Bontomatene, Gantinga"" is a sub-clinic about 4 km south",2853
+BONTORAMBA,BONTORAMBA,-5.598141,119.685483,osm_place,Puskesmas Bontoramba Jeneponto,ok,,2146
+BONTOSUNGGU KOTA,BINAMU,-5.668439,119.772009,google_maps,,ok,"PUSKESMAS BONTOSUNGGU KOTA. Google Maps: the listing with 64 reviews and opening hours. Two other listings (Jl. Pelita; Jl. Kesehatan, marked permanently closed) were not used",1581
+BULUDOANG,BANGKALA BARAT,-5.521693,119.504528,osm_place,Puskesmas Buludoang,ok,,1245
+BULULOE,TURATEA,-5.580794,119.745844,osm_place,Puskesmas Bululoe,ok,,1490
+BULUSIBATANG,BONTORAMBA,-5.562696,119.685529,osm_place,Puskesmas Bulusibatang,ok,,1323
+EMBO,TAMATALATEA,-5.659617,119.676647,approx_desa,,approx_1-2km,"News report (liputan4.com) puts it in ""lingkungan Embo, desa Turatea""; point = OSM centre of desa Turatea",1934
+KAPITA,BANGKALA,-5.546637,119.630326,osm_place,Puskesmas Kapita,ok,,1522
+RUMBIA,RUMBIA,-5.500484,119.850352,osm_place,Puskesmas Rumbia,ok;2_candidates,"OSM has two ""Puskesmas Rumbia"" points; kept the one inside Kec. Rumbia",1088
+TAMALATEA,TAMATALATEA,-5.63024,119.680791,osm_place,Puskesmas Tamalatea,ok,,3697
+TAROWANG,TAROWANG,-5.603901,119.859052,osm_place,Puskesmas Tarowang,ok,,1136
+TINO,TAROWANG,-5.577934,119.905344,osm_place,Puskesmas Tino,ok,,1402
+TOGO TOGO,BATANG,-5.623957,119.815911,approx_desa,,approx_1-2km,"Address ""Jl. Poros Togo-Togo, Kec. Batang"" (address from faskesbpjs.com list of BPJS facilities in Jeneponto); point = OSM centre of desa Togo-Togo",1367
+TOLO,KELARA,-5.562348,119.802517,osm_place,Puskesmas Tolo,ok,,3016
+TOMPOBULU,RUMBIA,-5.432455,119.878984,google_maps,,ok,PUSKESMAS TOMPOBULU RUMBIA JENEPONTO. Google Maps listing; matches the OSM point within 60 m,1264
