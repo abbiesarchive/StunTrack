@@ -1,0 +1,4 @@
+# Everything the app needs, plus tools to test our code
+-r requirements.txt
+pytest
+pgmpy>=1.0  # only checks our own Bayesian network
