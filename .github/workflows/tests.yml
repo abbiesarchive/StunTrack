@@ -22,16 +22,12 @@ jobs:
           python-version: "3.12"
           cache: pip
 
-      # 3. Install our libraries from requirements.txt, plus pytest.
+      # 3. Install our libraries, plus the tools used only for testing.
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
-          pip install pytest
+          pip install -r requirements-dev.txt
 
-      # 4. Run all tests.
-      #    pytest exits with code 5 when it finds NO tests at all. That is
-      #    the case right now (tests/ is empty), so we count code 5 as a pass.
-      #    Any real test failure (code 1) still fails the run.
+      # 4. Run all tests. Any failure gives a red cross.
       - name: Run pytest
-        run: pytest || [ $? -eq 5 ]
+        run: python -m pytest
