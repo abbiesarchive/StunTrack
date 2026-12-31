@@ -190,7 +190,7 @@ Berikut tabel 8 kombinasi menggunakan $\text{OR}_{\text{IbuPendek}} = 1{,}92$ (d
 | `True` | `False` | `False` | **0,181** | **0,181** | $\text{odds}_0 \times 2{,}55$ |
 | `True` | `False` | `True` | **0,435** | **0,435** | $\text{odds}_0 \times 2{,}55 \times 3{,}47$ |
 | `True` | `True` | `False` | **0,299** | **0,424** | $\text{odds}_0 \times 2{,}55 \times \text{OR}_{\text{Ibu}}$ |
-| `True` | `True` | `True` | **0,602** | **0,722** | Kombinasi 3 faktor risiko |
+| `True` | `True` | `True` | **0,596** | **0,722** | Kombinasi 3 faktor risiko |
 
 ---
 
